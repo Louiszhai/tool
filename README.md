@@ -56,6 +56,7 @@
 - [iThoughtsX](http://www.pc6.com/mac/129882.html) 另一款思维导图应用, 更加简洁和轻量.
 - [Pomodoro One](http://www.pc6.com/mac/136806.html) 番茄工作法的一款应用.
 - [Recess](http://imacami.net/#rss)规范时间的软件
+- [ReMynd](https://remyndai.com) - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 #### 博主必备
 
